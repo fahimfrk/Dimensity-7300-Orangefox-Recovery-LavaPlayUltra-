@@ -16,14 +16,21 @@ Right now ,I have successfully compiled twrp for my device and it is being under
 ##### DISPLAY     -1200*2400 (AMOLED)
 ##### OS          -ANDROID 15 VNDK 14
 
-## WORKING ON TWRP
-##### NO BOOTLOOPING
-##### RECOVERY TOUCH WORKS
-##### ADB SIDELOADING WORKS
-##### BASIC OPERATIONS ARE FINE
+## WORKING ON Orange Fox 12.1
+- Booting (`vendor_boot`)
+- Display & touch
+- ADB
+- Fastbootd
+- TrustKernel TEE (`VERIFY_STATE: 1`)
+- `/data` FBE decryption (PIN / password / pattern)
+- Multi-user detection (User `0` / User `10`)
+- MTP / USB file transfer
+- USB OTG / SD card support
+- Backup & restore
+- ZIP / OTA flashing
 
 ## BUGS
-###### PARTITION MOUNT - ERROR(CURRENTLY WORKING ON IT)
+###### Find & tell me.
 ###### CANT INSTALL ZIP FILES (WORKING ON IT)
 
 ## DEVICE TREE

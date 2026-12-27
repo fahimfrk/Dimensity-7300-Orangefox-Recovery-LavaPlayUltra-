@@ -1,9 +1,9 @@
 # Device identifier
 PRODUCT_DEVICE := lxx521
 PRODUCT_NAME := twrp_lxx521
-PRODUCT_BRAND := Lava
-PRODUCT_MODEL := Play_ultra
-PRODUCT_MANUFACTURER := Lava
+PRODUCT_BRAND := LAVA
+PRODUCT_MODEL := LAVA LXX521
+PRODUCT_MANUFACTURER := LAVA
 PRODUCT_RELEASE_NAME := Lava Play Ultra 5g
 
 # Device specific configs
